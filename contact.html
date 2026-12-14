@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>英雄聯盟 - 聯絡我們</title>
+  <meta name="description" content="英雄聯盟玩家客服、活動報名與英雄商店購買諮詢">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="container">
+    <!-- 導覽列 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-info">
+      <div class="container-fluid">
+        <!-- 點擊 Logo 回到首頁 -->
+          <img src="pictures/a2.jpg" width="50" height="50" alt="Logo">
+        <a class="navbar-brand" href="index.html">
+
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarScroll">
+          <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+            <!-- 首頁（可直接點擊回首頁，右側箭頭可展開選單） -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="index.html" id="navbarScrollingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">首頁</a>
+              <ul class="dropdown-menu" aria-labelledby="navbarScrollingDropdown">
+                <li><a class="dropdown-item" href="index.html">回到首頁總覽</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="index.html#a1">世界大賽線下觀賽派對</a></li>
+                <li><a class="dropdown-item" href="index.html#a2">召喚峽谷城市交流賽</a></li>
+                <li><a class="dropdown-item" href="index.html#a3">聯盟戰棋公開挑戰賽</a></li>
+                <li><a class="dropdown-item" href="index.html#a4">海克斯科技主題特展</a></li>
+              </ul>
+            </li>
+
+            <!-- 切換到商品頁面 -->
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">商品</a>
+            </li>
+
+            <!-- 目前所在的聯絡頁面 -->
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html">聯絡</a>
+            </li>
+
+            <!-- 外部連結（另開新分頁） -->
+            <li class="nav-item">
+  <a class="nav-link" href="https://www.leagueoflegends.com/zh-tw/" target="_blank" rel="noopener noreferrer">官方網站</a>
+</li>
+          </ul>
+
+          <form class="d-flex">
+            <input class="form-control me-2" type="search" placeholder="搜尋活動或英雄..." aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 紅色標題橫幅（與商店頁一致） -->
+  <div class="container-fluid bg-danger text-white text-center py-3 my-4">
+    <h2 class="fw-bold m-0" style="letter-spacing: 2px;">聯絡召喚師客服中心</h2>
+  </div>
+
+  <!-- 聯絡資訊與表單 -->
+  <div class="container my-5">
+    <div class="row g-5">
+      <!-- 左側：賽事與客服聯絡資訊 -->
+      <div class="col-md-5">
+        <h3 class="fw-bold mb-3">活動與客服資訊</h3>
+        <p class="text-secondary mb-4">
+          無論是線下觀賽派對報名、5V5 交流賽組隊問題，或是英雄商店角色購買諮詢，都歡迎透過以下方式與我們聯繫！
+        </p>
+        <table class="table table-bordered">
+          <tr>
+            <th class="bg-info text-dark" style="width: 30%;">主辦單位</th>
+            <td>英雄聯盟校園推廣社</td>
+          </tr>
+          <tr>
+            <th class="bg-info text-dark">活動據點</th>
+            <td>旗山車站 / 屏東車站</td>
+          </tr>
+          <tr>
+            <th class="bg-info text-dark">服務時間</th>
+            <td>週一至週五 09:00 ~ 18:00</td>
+          </tr>
+          <tr>
+            <th class="bg-info text-dark">客服信箱</th>
+            <td>lol_support@example.com</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- 右側：線上聯絡表單 -->
+      <div class="col-md-7">
+        <div class="card p-4 shadow-sm">
+          <h4 class="fw-bold mb-3">傳送訊息給我們</h4>
+          <form onsubmit="alert('訊息已成功送出！客服人員將盡快回覆您。'); return false;">
+            <div class="mb-3">
+              <label for="summonerName" class="form-label">召喚師名稱（遊戲 ID）</label>
+              <input type="text" class="form-control" id="summonerName" placeholder="例如：Faker#TW2" required>
+            </div>
+            <div class="mb-3">
+              <label for="emailInput" class="form-label">聯絡信箱</label>
+              <input type="email" class="form-control" id="emailInput" placeholder="name@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="topicSelect" class="form-label">諮詢類別</label>
+              <select class="form-select" id="topicSelect">
+                <option selected>線下活動 / 比賽報名諮詢</option>
+                <option>英雄商店購買問題（犽宿 / 卡特蓮娜 / 李星）</option>
+                <option>網站建議與問題回報</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="messageBox" class="form-label">問題描述</label>
+              <textarea class="form-control" id="messageBox" rows="4" placeholder="請詳細說明您的問題..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-danger px-4 py-2">送出訊息</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="container mt-5 mb-3">
+    <p><small>&copy; A115510357 2026</small></p>
+  </footer>
+</body>
+</html>

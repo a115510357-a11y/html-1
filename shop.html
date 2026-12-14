@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>英雄聯盟 - 商品商店</title>
+  <meta name="description" content="英雄聯盟遊戲模式介紹與英雄商店頁面">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous"></script>
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+      background-color: #ffffff;
+    }
+
+    /* 頂部滿版主視覺橫幅 */
+    .hero-banner {
+      width: 100%;
+      max-height: 480px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* 三大模式標題顏色 */
+    .mode-5v5 { color: #b85d3b; font-weight: 700; font-size: 28px; }
+    .mode-aram { color: #d4b13b; font-weight: 700; font-size: 28px; }
+    .mode-tft { color: #2e8b57; font-weight: 700; font-size: 28px; }
+
+    /* 紅色滿版「商店」橫幅 */
+    .shop-banner {
+      width: 100%;
+      background-color: #d92b3a;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px 0;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 3px;
+    }
+
+    /* 英雄商品區塊 */
+    .heroes-heading {
+      color: #2e8b57;
+      font-size: 36px;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .hero-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .hero-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 18px;
+      background-color: #222222;
+    }
+
+    .hero-name {
+      font-size: 28px;
+      font-weight: 700;
+      color: #222222;
+      margin-bottom: 8px;
+    }
+
+    .hero-title {
+      color: #2980b9;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .hero-quote {
+      color: #d35400;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .hero-bio {
+      color: #555555;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+      flex-grow: 1;
+    }
+
+    .hero-price {
+      font-size: 22px;
+      font-weight: 700;
+      color: #b85d3b;
+      margin-bottom: 16px;
+    }
+
+    .hero-price del {
+      color: #888888;
+      font-size: 17px;
+      font-weight: 400;
+      margin-right: 6px;
+    }
+
+    .btn-buy {
+      display: block;
+      width: 100%;
+      background-color: #d93848;
+      color: #ffffff;
+      text-align: center;
+      text-decoration: none;
+      font-size: 17px;
+      padding: 12px 0;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-buy:hover {
+      background-color: #b52634;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 單一且乾淨的導覽列 -->
+  <header class="container">
+    <nav class="navbar navbar-expand-lg navbar-light bg-info">
+      <div class="container-fluid">
+        <!-- 點擊 Logo 回到首頁 -->
+        
+          <img src="pictures/a2.jpg" width="50" height="50" alt="Logo">
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarScroll">
+          <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+            <!-- 切換到首頁 -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="index.html" id="navbarScrollingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">首頁</a>
+              <ul class="dropdown-menu" aria-labelledby="navbarScrollingDropdown">
+                <li><a class="dropdown-item" href="index.html">回到首頁總覽</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="index.html#a1">世界大賽線下觀賽派對</a></li>
+                <li><a class="dropdown-item" href="index.html#a2">召喚峽谷城市交流賽</a></li>
+                <li><a class="dropdown-item" href="index.html#a3">聯盟戰棋公開挑戰賽</a></li>
+                <li><a class="dropdown-item" href="index.html#a4">海克斯科技主題特展</a></li>
+              </ul>
+            </li>
+
+            <!-- 目前所在的商品頁面 -->
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="shop.html">商品</a>
+            </li>
+
+            <!-- 切換到聯絡頁面 -->
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">聯絡</a>
+            </li>
+
+            <!-- 外部連結（另開新分頁） -->
+            <li class="nav-item">
+              <a class="nav-link" href="https://www.leagueoflegends.com/zh-tw/" target="_blank">官方網站</a>
+            </li>
+          </ul>
+
+          <form class="d-flex">
+            <input class="form-control me-2" type="search" placeholder="搜尋活動或英雄..." aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 1. 滿版主視覺橫幅 -->
+  <img src="pictures/a1.jpg" alt="League of Legends" class="hero-banner">
+
+  <!-- 2. 三大模式介紹（5V5 / 隨機單中 / 聯盟戰棋） -->
+  <section class="container my-5">
+    <div class="row text-center g-4">
+      <div class="col-md-4">
+        <h3 class="mode-5v5">5V5</h3>
+        <p class="text-secondary m-0">最經典的 5 對 5 競技 MOBA 模式</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="mode-aram">隨機單中</h3>
+        <p class="text-secondary m-0">俗稱「大亂戰」</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="mode-tft">聯盟戰棋</h3>
+        <p class="text-secondary m-0">「自走棋」策略遊戲</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 紅色滿版「商店」橫幅 -->
+  <div class="shop-banner">
+    商店
+  </div>
+
+  <!-- 4. 英雄三欄商品區 -->
+  <section class="container my-5">
+    <h1 class="heroes-heading">英雄</h1>
+
+    <div class="row g-4">
+      <!-- 英雄 1：犽宿 -->
+      <div class="col-md-4">
+        <div class="hero-card">
+          <img src="pictures/yasuo.jpg" alt="犽宿">
+          <h3 class="hero-name">犽宿</h3>
+          <p class="hero-title">放逐浪人</p>
+          <p class="hero-quote">死亡就像一陣風，永遠伴隨着我</p>
+          <p class="hero-bio">職業與身份：敏捷劍客、鬥士、逃亡者</p>
+          <div class="hero-price">
+            <del>4800</del> 1200
+          </div>
+          <a href="contact.html" class="btn-buy">購買角色</a>
+        </div>
+      </div>
+
+      <!-- 英雄 2：卡特蓮娜 -->
+      <div class="col-md-4">
+        <div class="hero-card">
+          <img src="pictures/katarina.jpg" alt="卡特蓮娜">
+          <h3 class="hero-name">卡特蓮娜</h3>
+          <p class="hero-title">頂尖刺客</p>
+          <p class="hero-quote">暴力可以解決一切</p>
+          <p class="hero-bio">傳奇將軍杜·克卡奧的長女，諾克薩斯頂尖刺客</p>
+          <div class="hero-price">
+            原價 <del>4800</del> 1600
+          </div>
+          <a href="contact.html" class="btn-buy">購買角色</a>
+        </div>
+      </div>
+
+      <!-- 英雄 3：李星 -->
+      <div class="col-md-4">
+        <div class="hero-card">
+          <img src="pictures/leesin.jpg" alt="李星">
+          <h3 class="hero-name">李星</h3>
+          <p class="hero-title">盲眼武僧</p>
+          <p class="hero-quote">控制自己，就能控制敵人</p>
+          <p class="hero-bio">精通愛歐尼亞古代武術的大師級武鬥家，體內蘊含著龍魂之力</p>
+          <div class="hero-price">
+            原價 <del>4800</del> 1600
+          </div>
+          <a href="contact.html" class="btn-buy">購買角色</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 頁尾版權 -->
+  <footer class="container mt-5 mb-3">
+    <p><small>&copy; 2026 A115510357</small></p>
+  </footer>
+
+</body>
+</html>
